@@ -31,10 +31,13 @@ The goal is to show how different AI methods can be combined for education-relat
 Personalized_RS/
 │
 ├── notebooks/              # Jupyter notebooks for demo & experiments
-│   ├── 01_data_preprocessing.ipynb
-│   ├── 02_supervised_model.ipynb
-│   ├── 03_clustering.ipynb
-│   ├── 04_rl_policy_demo.ipynb   # Full demo notebook
+│   ├── 01_eda.ipynb
+│   ├── 02_supervised_pipeline.ipynb
+│   ├── 03_unsupervised.ipynb
+│   ├── 04_RL.ipynb   # Reinforecement notebook
+│   ├── 05_RL_Analysis.ipynb   # RL Analysis notebook
+│   ├── demo.ipynb   # Full Demo notebook
+│   ├── main_notebook.ipynb   
 │   └── models/              # Saved models (.joblib, .pkl)
 │
 ├── scripts/                # Python scripts for modular code
@@ -124,7 +127,7 @@ Explore results and try your own experiments.
 
 ## 📄 Report
 
-A short research-style report (**2–3 pages**) is included as `report.pdf`, summarizing:
+A short research-style report (**2–3 pages**) is included as `Project_Report.pdf`, summarizing:
 
 - Problem motivation  
 - Methods used  
