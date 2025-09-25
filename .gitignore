@@ -1,0 +1,69 @@
+# ==========================
+# OS / IDE Files
+# ==========================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vscode/
+.idea/
+.venv/
+.env/
+
+# ==========================
+# Python & Jupyter
+# ==========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ==========================
+# Data Files (Skip large datasets)
+# ==========================
+data/
+*.csv
+*.xlsx
+*.xls
+*.json
+*.zip
+*.tar
+*.gz
+
+# ==========================
+# Models (Skip heavy models)
+# ==========================
+models/
+notebooks/models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# ==========================
+# Reports / Docs
+# ==========================
+# Keep only final report (report.pdf), ignore drafts or large raw exports
+*.docx
+
+# ==========================
+# Exports / Figures
+# ==========================
+exports/
+figures/
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# ==========================
+# Requirements
+# ==========================
+# Keep requirements.txt but ignore other auto-generated env files
+requirements.txt
+Pipfile
+Pipfile.lock
+poetry.lock
